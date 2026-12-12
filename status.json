@@ -1,0 +1,74 @@
+{
+ "updated": 1797069456,
+ "host": {
+  "load": [
+   0.47,
+   0.49,
+   0.42
+  ],
+  "cpus": 16,
+  "mem_total": 32887586816,
+  "mem_available": 28475629568,
+  "disk_total": 997567885312,
+  "disk_free": 102432043008
+ },
+ "error": "database unreachable: connection failed: connection to server at \"127.0.0.1\", port 15433 failed: Connection refused\n\tIs the server running on that host and accepting TCP/IP connections?",
+ "published": {
+  "v3": 0,
+  "v3-multilib": 0
+ },
+ "recipes": {
+  "sync.log": [
+   "direct: zig: skipped (1 conflicts, ['both sides changed sources/checksums: recompute with updpkgsums', 'pkgver changed under local source edits: recompute checksums'])",
+   "direct: committed 1340, skipped 21: python-sphinx-inline-tabs openimagedenoise opencv libmodplug unicode-emoji qt6-base kirigami baloo opensubdiv blender xdg-desktop-portal-cosmic unace ghostty icmake python-cachecontrol obs-studio ollama pnpm tor usb_modeswitch zig",
+   "exit=0"
+  ],
+  "import.log": [
+   "imported 911, skipped 13",
+   "committed",
+   "exit=0"
+  ]
+ },
+ "coordinator": [
+  "    return json.load(r)",
+  "           ~~~~~~~~~^^^",
+  "  File \"/usr/lib/python3.14/json/__init__.py\", line 298, in load",
+  "    return loads(fp.read(),",
+  "                 ~~~~~~~^^",
+  "  File \"/usr/lib/python3.14/http/client.py\", line 510, in read",
+  "    s = self._safe_read(self.length)",
+  "  File \"/usr/lib/python3.14/http/client.py\", line 671, in _safe_read",
+  "    raise IncompleteRead(data, amt - len(data))",
+  "http.client.IncompleteRead: IncompleteRead(12092 bytes read, 5 more expected)",
+  "Traceback (most recent call last):",
+  "  File \"<frozen runpy>\", line 203, in _run_module_as_main",
+  "  File \"<frozen runpy>\", line 88, in _run_code",
+  "  File \"/opt/venv/lib/python3.14/site-packages/kservice/daemon.py\", line 737, in <module>",
+  "    main()",
+  "    ~~~~^^",
+  "  File \"/opt/venv/lib/python3.14/site-packages/kservice/daemon.py\", line 728, in main",
+  "    d.tick()",
+  "    ~~~~~~^^",
+  "  File \"/opt/venv/lib/python3.14/site-packages/kservice/daemon.py\", line 306, in tick",
+  "    self.step(*rows[0])",
+  "    ~~~~~~~~~^^^^^^^^^^",
+  "  File \"/opt/venv/lib/python3.14/site-packages/kservice/daemon.py\", line 323, in step",
+  "    done = self.bb.completed({extra[\"brid\"][b] for b in running if b in extra[\"brid\"]})",
+  "  File \"/opt/venv/lib/python3.14/site-packages/kservice/daemon.py\", line 106, in completed",
+  "    done = self._req(",
+  "        f\"buildrequests?complete=true&buildrequestid__ge={min(brids)}&field=buildrequestid&field=complete\"",
+  "    )",
+  "  File \"/opt/venv/lib/python3.14/site-packages/kservice/daemon.py\", line 76, in _req",
+  "    return json.load(r)",
+  "           ~~~~~~~~~^^^",
+  "  File \"/usr/lib/python3.14/json/__init__.py\", line 298, in load",
+  "    return loads(fp.read(),",
+  "                 ~~~~~~~^^",
+  "  File \"/usr/lib/python3.14/http/client.py\", line 510, in read",
+  "    s = self._safe_read(self.length)",
+  "  File \"/usr/lib/python3.14/http/client.py\", line 671, in _safe_read",
+  "    raise IncompleteRead(data, amt - len(data))",
+  "http.client.IncompleteRead: IncompleteRead(13659 bytes read, 2 more expected)",
+  "buildbot unreachable, retrying: <urlopen error [Errno 111] Connection refused>"
+ ]
+}
